@@ -1,0 +1,5 @@
+agno
+python-dotenv
+groq
+streamlit
+youtube-transcript-api
