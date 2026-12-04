@@ -14,7 +14,7 @@ except Exception:
     api_key = os.getenv("GROQ_API_KEY")
 
 if not api_key:
-    raise ValueError("GROQ_API_KEY not found!")
+    st.error("API Key not found!")
 
 def build_youtube_agent():
     return Agent(
