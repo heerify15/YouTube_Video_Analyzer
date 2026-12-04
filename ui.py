@@ -161,6 +161,38 @@ st.markdown(
         transform: translateY(-1px);
     }
 
+    /* Open Original Video Button */
+    [data-testid="stLinkButton"] a {
+        background-color: #ff414b !important;
+        color: #ffffff !important;
+        border: 1px solid #ff414b !important;
+        border-radius: 10px !important;
+        font-weight: 700 !important;
+    }
+
+    /* Download Analysis Report Button */
+    [data-testid="stDownloadButton"] button {
+        background-color: #ff414b !important;
+        color: #ffffff !important;
+        border: 1px solid #ff414b !important;
+        border-radius: 10px !important;
+        font-weight: 700 !important;
+    }
+
+    /* Force white button text */
+    [data-testid="stLinkButton"] a *,
+    [data-testid="stDownloadButton"] button * {
+        color: #ffffff !important;
+    }
+
+    /* Hover Effects */
+    [data-testid="stLinkButton"] a:hover,
+    [data-testid="stDownloadButton"] button:hover {
+        background-color: #ff525b !important;
+        border-color: #ff525b !important;
+        transform: translateY(-1px);
+    }
+
     /* Report containers */
     [data-testid="stVerticalBlockBorderWrapper"] {
         border-color: #292e3a;
@@ -178,6 +210,7 @@ st.markdown(
         font-size: 0.8rem;
         padding-top: 2rem;
     }
+
     </style>
     """,
     unsafe_allow_html=True,
