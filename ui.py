@@ -1,4 +1,3 @@
-
 import re
 import streamlit as st
 from youtube_video_analyzer import build_youtube_agent
@@ -21,6 +20,11 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+    /* Hide Top Bar of Streamlit */
+    #MainMenu, footer, header {
+        visibility: hidden;
+    }
+
     /* Main background */
     .stApp {
         background: #0b0d12;
@@ -86,6 +90,13 @@ st.markdown(
         font-size: 1.05rem;
         line-height: 1.8;
         margin-top: 1rem;
+    }
+
+    [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+    [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] li,
+    [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] strong,
+    [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h3 {
+        color: #ffffff !important;
     }
 
     /* Cards */
@@ -412,8 +423,8 @@ if st.session_state.analysis_report:
 st.markdown(
     """
     <div class="footer">
-        Built with ❤️ using Python, Streamlit and Agno<br>
-        AI-generated insights may require verification.
+        Built with ❤️ by Heer Shah<br>
+        Tech Stack: Python, Streamlit and Agno<br>
     </div>
     """,
     unsafe_allow_html=True,
