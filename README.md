@@ -16,6 +16,8 @@ TubeNotes is an AI-powered application that analyzes YouTube videos and generate
 - **Analysis History:** Access previous analyses during the current session.
 - **Interactive Interface:** A custom dark-themed interface with crimson accents, built using Streamlit and CSS.
 
+## Explore TubeNotes: https://tubenotes-youtube-video-analyzer.streamlit.app/
+
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
